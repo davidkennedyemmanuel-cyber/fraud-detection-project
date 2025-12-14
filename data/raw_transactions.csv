@@ -1,0 +1,11 @@
+transaction_id,user_id,amount,transaction_type,device_type,location,hour,transactions_last_24h,avg_amount_last_7d,is_new_device,is_fraud
+T001,U001,12000,transfer,android,Dar_es_Salaam,10,3,8500,0,0
+T002,U002,450000,withdrawal,android,Arusha,2,12,30000,1,1
+T003,U003,8000,payment,ios,Mwanza,14,2,7000,0,0
+T004,U001,300000,transfer,android,Dodoma,1,15,10000,1,1
+T005,U004,15000,payment,android,Dar_es_Salaam,16,1,12000,0,0
+T006,U005,600000,transfer,android,Mbeya,3,18,40000,1,1
+T007,U003,9000,payment,ios,Mwanza,15,3,7500,0,0
+T008,U006,250000,withdrawal,android,Tanga,4,20,20000,1,1
+T009,U002,7000,payment,android,Arusha,11,2,6500,0,0
+T010,U007,500000,transfer,android,Kigoma,1,22,35000,1,1
